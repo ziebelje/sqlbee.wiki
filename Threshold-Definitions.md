@@ -28,7 +28,7 @@ This is the maximum outdoor temperature above which the auxiliary heat will not 
 The minimum difference between the current temperature and set temperature before the system calls for heat. If your setpoint is to 72°F and this value is 2°F, then the heat will not engage until the temperature is 70°F.
 
 ### Heat Dissipation Time
-todo
+The amount of time the fan will run after the heat set point has been reached and the call for heat has been turned off. Running the fan for a period of time allows for any heated air left in the ducts to circulate throughout the home.
 
 ### Aux Min On Time
 todo
@@ -37,7 +37,7 @@ todo
 The minimum difference between the current temperature and set temperature before the system calls for cool. If your setpoint is is 72°F and this value is 2°F, then the air conditioning will not engage until the temperature is 74°F.
 
 ### Cool Dissipation Time
-todo
+The amount of time the fan will run after the cool has been turned off. Running the fan for a period of time allows for any cooled air left in the ducts to circulate throughout the home.
 
 ### Compressor Min On Time
 todo
