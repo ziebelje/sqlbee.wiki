@@ -1,4 +1,4 @@
-## Setting Definitions
+## Threshold Definitions
 
 To get to these settings, you will need to use the Ecobee itself; they are not available in the app or web portal. Touch the menu icon on the bottom left > Settings (Preferences & Defaults) > Installation settings > Thresholds.
 
