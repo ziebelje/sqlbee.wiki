@@ -41,7 +41,7 @@ todo
 ### Aux Min On Time
 todo
 
-### Cool Differential
+### Cool Differential Temperature
 2°F
 
 Lower this slightly for more comfort.
