@@ -31,7 +31,9 @@ Here's an example of what to look for. Notice how the indoor temperature (white 
 On the other hand, for maximum comfort and cost, set this value to 70°F. This will allow the aux heat to turn on frequently to rapidly heat your home when you want a temperature increase.
 
 ### Heat Differential Temperature
-todo
+2°F
+
+Lower this slightly for more comfort.
 
 ### Heat Dissipation Time
 todo
@@ -40,7 +42,9 @@ todo
 todo
 
 ### Cool Differential
-todo
+2°F
+
+Lower this slightly for more comfort.
 
 ### Cool Dissipation Time
 todo
