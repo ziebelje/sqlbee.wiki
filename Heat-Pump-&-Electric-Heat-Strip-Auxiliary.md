@@ -1,4 +1,4 @@
-## Heat Pump / Electric Heat Strip Auxiliary
+## Heat Pump & Electric Heat Strip Auxiliary
 
 These are the recommended settings for a system with a heat pump (compressor) as the primary with electric heat strips as auxiliary. If a setting is not present on this list it is not related to this configuration. You may also have more or less settings available to you depending on your specific equipment. For example: your compressor may only have a single stage and thus the compressor stage 2 settings would be hidden on your ecobee.
 
