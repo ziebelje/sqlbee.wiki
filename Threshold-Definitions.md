@@ -4,7 +4,7 @@ To get to these settings, you will need to use the Ecobee itself; they are not a
 
 Much of this information was sourced directly from the [ecobee user manual](https://www.ecobee.com/wp-content/uploads/2014/09/ecobee3_UserGuide1.pdf).
 
-### Auto Heat/Cool
+### [Auto Heat/Cool](#foo)
 Allows you to use auto mode on the ecobee; useful in the Spring or Fall when you may want to heat or cool your home without having to manually switch between modes.
 
 ### Heat/Cool Min Delta
