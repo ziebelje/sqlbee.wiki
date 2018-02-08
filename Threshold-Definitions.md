@@ -25,7 +25,7 @@ Uses the air conditioning to reduce the humidity by cooling beyond the current s
 This is the maximum outdoor temperature above which the auxiliary heat will not be engaged.
 
 ### Heat Differential Temperature
-todo
+The minimum difference between the current temperature and set temperature before the system calls for heat. If your setpoint is to 72°F and this value is 2°F, then the heat will not engage until the temperature is 70°F.
 
 ### Heat Dissipation Time
 todo
@@ -33,8 +33,8 @@ todo
 ### Aux Min On Time
 todo
 
-### Cool Differential
-todo
+### Cool Differential Temperature
+The minimum difference between the current temperature and set temperature before the system calls for cool. If your setpoint is is 72°F and this value is 2°F, then the air conditioning will not engage until the temperature is 74°F.
 
 ### Cool Dissipation Time
 todo
