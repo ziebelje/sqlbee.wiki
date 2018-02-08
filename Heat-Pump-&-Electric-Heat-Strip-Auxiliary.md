@@ -36,7 +36,7 @@ On the other hand, for maximum comfort and cost, set this value to 70°F. This w
 Lower this slightly for more comfort.
 
 ### Heat Dissipation Time
-todo
+30 seconds
 
 ### Aux Min On Time
 todo
@@ -47,7 +47,7 @@ todo
 Lower this slightly for more comfort.
 
 ### Cool Dissipation Time
-todo
+30 seconds
 
 ### Compressor Min On Time
 todo
