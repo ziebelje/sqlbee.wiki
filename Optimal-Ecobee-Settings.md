@@ -74,7 +74,7 @@ This is something that you will need to determine on your own. For maximum comfo
 
 Here's an example of what to look for. Notice how the indoor temperature (white line) begins to drop when the outdoor temperature reaches about 13°F even though the compressor is running. This is the value you should use here. If you are ok with your home getting a few degrees cooler then you can set this value even lower to save money.
 
-![test]([Imgur](https://i.imgur.com/QP2SwHX.png))
+![test](https://i.imgur.com/QP2SwHX.png)
 
 ### Heat Differential Temperature
 ### Heat Dissipation Time
