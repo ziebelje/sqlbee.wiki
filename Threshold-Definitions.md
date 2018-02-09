@@ -31,7 +31,7 @@ The minimum difference between the current temperature and set temperature befor
 The amount of time the fan will run after the heat set point has been reached and the call for heat has been turned off. Running the fan for a period of time allows for any heated air left in the ducts to circulate throughout the home.
 
 ### Aux Min On Time
-todo
+The amount of time the aux heat is required to be on in any cycle. This prevents putting unnecessary stress on the system.
 
 ### Cool Differential Temperature
 The minimum difference between the current temperature and set temperature before the system calls for cool. If your setpoint is is 72°F and this value is 2°F, then the air conditioning will not engage until the temperature is 74°F.
@@ -40,7 +40,7 @@ The minimum difference between the current temperature and set temperature befor
 The amount of time the fan will run after the cool has been turned off. Running the fan for a period of time allows for any cooled air left in the ducts to circulate throughout the home.
 
 ### Compressor Min On Time
-todo
+The amount of time the compressor is required to be on in any cycle. This prevents putting unnecessary stress on the system.
 
 ### Compressor Reverse Staging
 todo
