@@ -39,7 +39,7 @@ Lower this slightly for more comfort.
 30 seconds
 
 ### Aux Min On Time [(?)](Threshold-Definitions#aux-min-on-time)
-todo
+5 minutes
 
 ### Cool Differential Temperature [(?)](Threshold-Definitions#cool-differential-temperature)
 2°F
@@ -50,7 +50,7 @@ Lower this slightly for more comfort.
 30 seconds
 
 ### Compressor Min On Time [(?)](Threshold-Definitions#compressor-min-on-time)
-todo
+5 minutes
 
 ### Compressor Reverse Staging [(?)](Threshold-Definitions#compressor-reverse-staging)
 todo
