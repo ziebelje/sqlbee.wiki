@@ -5,21 +5,21 @@ These are the recommended settings for a system with a heat pump (compressor) as
 ### Auto Heat/Cool [(?)](Threshold-Definitions#auto-heatcool)
 Enable
 
-### Heat/Cool Min Delta
+### Heat/Cool Min Delta [(?)](Threshold-Definitions#heatcool-min-delta)
 5°F
 
 You may set this as low as 2°F for maximum comfort, although the difference will be minimal.
 
-### Compressor Min Cycle Off Time
+### Compressor Min Cycle Off Time [(?)](Threshold-Definitions#compressor-min-cycle-off-time)
 600 seconds
 
-### Compressor Min Outdoor Temperature
+### Compressor Min Outdoor Temperature [(?)](Threshold-Definitions#compressor-min-outdoor-temperature)
 Disabled
 
-### AC Overcool Max
+### AC Overcool Max [(?)](Threshold-Definitions#ac-overcool-max)
 Disabled
 
-### Aux Heat Max Outdoor Temperature
+### Aux Heat Max Outdoor Temperature [(?)](Threshold-Definitions#aux-heat-max-outdoor-temperature)
 Variable
 
 This is something that you will need to determine on your own. To minimize aux usage you will want to set this value to 0°F and watch your system monitor on the ecobee website. Find the outdoor temperature at which your compressor can no longer heat your home to the requested setpoint.
@@ -30,51 +30,51 @@ Here's an example of what to look for. Notice how the indoor temperature (white 
 
 On the other hand, for maximum comfort and cost, set this value to 70°F. This will allow the aux heat to turn on frequently to rapidly heat your home when you want a temperature increase.
 
-### Heat Differential Temperature
+### Heat Differential Temperature [(?)](Threshold-Definitions#heat-differential-temperature)
 2°F
 
 Lower this slightly for more comfort.
 
-### Heat Dissipation Time
+### Heat Dissipation Time [(?)](Threshold-Definitions#heat-dissipation-time)
 30 seconds
 
-### Aux Min On Time
+### Aux Min On Time [(?)](Threshold-Definitions#aux-min-on-time)
 todo
 
-### Cool Differential Temperature
+### Cool Differential Temperature [(?)](Threshold-Definitions#cool-differential-temperature)
 2°F
 
 Lower this slightly for more comfort.
 
-### Cool Dissipation Time
+### Cool Dissipation Time [(?)](Threshold-Definitions#cool-dissipation-time)
 30 seconds
 
-### Compressor Min On Time
+### Compressor Min On Time [(?)](Threshold-Definitions#compressor-min-on-time)
 todo
 
-### Compressor Reverse Staging
+### Compressor Reverse Staging [(?)](Threshold-Definitions#compressor-reverse-staging)
 todo
 
-### Compressor Stage 2 Temperature Delta
+### Compressor Stage 2 Temperature Delta [(?)](Threshold-Definitions#compressor-stage-2-temperature-delta)
 todo
 
-### Compressor Stage 1 Max Runtime
+### Compressor Stage 1 Max Runtime [(?)](Threshold-Definitionscompressor-stage-1-max-runtime)
 todo
 
-### Compressor to Aux Temperature Delta
+### Compressor to Aux Temperature Delta [(?)](Threshold-Definitions#compressor-to-aux-temperature-delta)
 todo
 
-### Compressor to Aux Runtime
+### Compressor to Aux Runtime [(?)](Threshold-Definitions#compressor-to-aux-runtime)
 todo
 
-### Aux Reverse Staging
+### Aux Reverse Staging [(?)](Threshold-Definitions#aux-reverse-staging)
 todo
 
-### Temperature Correction
+### Temperature Correction [(?)](Threshold-Definitions#temperature-correction)
 todo
 
-### Humidity Correction
+### Humidity Correction [(?)](Threshold-Definitions#humidity-correction)
 todo
 
-### Thermal Protect
+### Thermal Protect [(?)](Threshold-Definitions#thermal-protect)
 todo
