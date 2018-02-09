@@ -1,6 +1,6 @@
 **[Threshold Settings](https://github.com/ziebelje/sqlbee/wiki/Threshold-Definitions)**
 
-**[General Settings](General-Settings)**
+  **[General Recommendations](General-Recommendations)**
 
-**[Heat Pump & Electric Heat Strip Auxiliary](Heat-Pump-&-Electric-Heat-Strip-Auxiliary)**
+  **[Heat Pump & Electric Heat Strip Auxiliary](Heat-Pump-&-Electric-Heat-Strip-Auxiliary)**
 
