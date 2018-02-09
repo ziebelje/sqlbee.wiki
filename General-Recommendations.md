@@ -1,7 +1,7 @@
 ## General Recommendations
 
 ### Auto Heat/Cool [(?)](Threshold-Definitions#auto-heatcool)
-Enable
+Enable  
 _Enable switching to auto mode; useful in the spring and fall._
 
 ### Heat/Cool Min Delta [(?)](Threshold-Definitions#heatcool-min-delta)
