@@ -43,31 +43,31 @@ The amount of time the fan will run after the cool has been turned off. Running 
 The amount of time the compressor is required to be on in any cycle. This prevents putting unnecessary stress on the system.
 
 ### Compressor Reverse Staging
-todo
+If this option is enabled, the thermostat will cycle down from the higher stages so that as it approaches set point it will only be running in stage 1. The HVAC equipment will start in stage 1. As the stage 1 temperature delta is exceeded, the second stage will engage. Once the equipment has brought the current temperature back to within the temperature delta, stage 2 will disengage and stage 1 remain running until the set point is meet.
 
 ### Compressor Stage 2 Temperature Delta
-todo
+The minimum difference between the current temperature and set temperature that will activate the auxiliary heat (regardless if the maximum run time of the previous stage was reached).
 
 ### Compressor Stage 1 Max Runtime
-todo
+The maximum amount of time stage 1 will run before engaging the next stage.
 
 ### Compressor to Aux Temperature Delta
-todo
+The minimum difference between the current temperature and the set temperature that will activate this stage (regardless if the maximum run time of the previous stage was reached).
 
 ### Compressor to Aux Runtime
-todo
+The maximum amount of time this stage will run before engaging the next stage.
 
 ### Aux Reverse Staging
-todo
+When enabled, the aux heat will be disabled when the thermostat determines that it is possible for a lower stage to finish heating to the desired setpoint.
 
 ### Temperature Correction
-todo
+If the temperature where your thermostat is located does not represent the actual temperature, use this to compensate.
 
 ### Humidity Correction
-todo
+If the humidity where your thermostat is located does not represent the actual humidity, use this to compensate.
 
 ### Thermal Protect
-todo
+If enabled, your thermostat will ignore sensor readings that deviate from the average home temperature by this value. This prevents your home from heating or cooling excessively if sensors are placed in sub-optimal locations like near cold windows or a heat source.
 
 ### Installer Code
-todo
+To prevent accidental modifications to the installation settings, you can enable a 4-digit installer code. This code is preprogrammed to 3262.
