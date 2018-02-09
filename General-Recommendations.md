@@ -8,7 +8,7 @@ _Enable switching to auto mode; useful in the spring and fall._
 5°F  
 _You may set this as low as 2°F for maximum comfort, although the difference will be minimal._
 
-Thermal Protect [(?)](Threshold-Definitions#thermal_protect)
+### Thermal Protect [(?)](Threshold-Definitions#thermal_protect)
 5°F  
 _Ignore sensors with readings that appear to be inaccurate._
 
