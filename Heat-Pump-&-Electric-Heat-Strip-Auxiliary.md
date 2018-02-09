@@ -24,7 +24,7 @@ Variable
 
 This is something that you will need to determine on your own. To minimize aux usage you will want to set this value to 0°F and watch your system monitor on the ecobee website. Find the outdoor temperature at which your compressor can no longer heat your home to the requested setpoint.
 
-Here's an example of what to look for. Notice how the indoor temperature (white line) begins to drop when the outdoor temperature reaches about 13°F even though the compressor is running. The outdoor temperature at this point is the value you should use here. If you are ok with your home getting a few degrees cooler then you can set this value even lower to save money.
+Here's an example of what to look for. Notice how the indoor temperature (white line) begins to drop when the outdoor temperature reaches about 13°F even though the compressor is running. The outdoor temperature at this point is the value you should use here (this is often referred to as your "balance point"). If you are ok with your home getting a few degrees cooler then you can set this value even lower to save money.
 
 [![test](https://i.imgur.com/QP2SwHX.png)](https://i.imgur.com/QP2SwHX.png)
 
