@@ -2,13 +2,7 @@
 
 These are the recommended settings for a system with a heat pump (compressor) as the primary with electric heat strips as auxiliary. If a setting is not present on this list it is not related to this configuration. You may also have more or less settings available to you depending on your specific equipment. For example: your compressor may only have a single stage and thus the compressor stage 2 settings would be hidden on your ecobee.
 
-### Auto Heat/Cool [(?)](Threshold-Definitions#auto-heatcool)
-Enable
-
-### Heat/Cool Min Delta [(?)](Threshold-Definitions#heatcool-min-delta)
-5°F
-
-You may set this as low as 2°F for maximum comfort, although the difference will be minimal.
+**These are recommendations only and may not be the optimal settings for your home. Please take time to understand each setting and consult with a professional if necessary.**
 
 ### Compressor Min Cycle Off Time [(?)](Threshold-Definitions#compressor-min-cycle-off-time)
 600 seconds
