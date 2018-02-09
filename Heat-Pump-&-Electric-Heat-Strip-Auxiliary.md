@@ -53,28 +53,19 @@ Lower this slightly for more comfort.
 5 minutes
 
 ### Compressor Reverse Staging [(?)](Threshold-Definitions#compressor-reverse-staging)
-todo
+On
 
 ### Compressor Stage 2 Temperature Delta [(?)](Threshold-Definitions#compressor-stage-2-temperature-delta)
-todo
+3°F
 
 ### Compressor Stage 1 Max Runtime [(?)](Threshold-Definitionscompressor-stage-1-max-runtime)
-todo
+Not Used
 
 ### Compressor to Aux Temperature Delta [(?)](Threshold-Definitions#compressor-to-aux-temperature-delta)
-todo
+°F
 
 ### Compressor to Aux Runtime [(?)](Threshold-Definitions#compressor-to-aux-runtime)
-todo
+Not Used
 
 ### Aux Reverse Staging [(?)](Threshold-Definitions#aux-reverse-staging)
-todo
-
-### Temperature Correction [(?)](Threshold-Definitions#temperature-correction)
-todo
-
-### Humidity Correction [(?)](Threshold-Definitions#humidity-correction)
-todo
-
-### Thermal Protect [(?)](Threshold-Definitions#thermal-protect)
-todo
+On
