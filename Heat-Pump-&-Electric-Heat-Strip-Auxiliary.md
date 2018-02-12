@@ -14,8 +14,8 @@ These settings are meant to provide acceptable comfort while minimizing aux heat
 _Require the compressor to remain off for 10 minutes before turning back on._
 
 ### Compressor Min Outdoor Temperature [(?)](Threshold-Definitions#compressor-min-outdoor-temperature)
-Disabled  
-_Always use the compressor no matter how cold it is outside. Your aux heat may kick on to supplement when it's too cold._
+0°F  
+_Use the compressor up to 0°F outside. Your aux heat may kick on to supplement when it's too cold._
 
 ### AC Overcool Max [(?)](Threshold-Definitions#ac-overcool-max)
 Disabled  
