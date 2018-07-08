@@ -16,7 +16,7 @@ This enforces a minimum time that the compressor must be off between cycles. Thi
 In general, higher values are better for your system but will give you larger temperature swings. Lower values are worse for your system (and more expensive) but provide more comfort.
 
 ### Compressor Min Outdoor Temperature
-This is the outdoor temperature where your compressor will no longer be allowed to run. Even though a heat pump becomes much less efficient and useful at temperatures below 20°F, it still works. This feature is typically used for air-to-air source heat pumps.
+This is the outdoor temperature where your compressor will no longer be allowed to run. Even though a heat pump becomes much less efficient and useful at temperatures below 20°F, it still works. This feature is typically used for air-to-air source heat pumps. For cool-only units, you may need to set this value higher to avoid damage; check your model's recommended minimum temperature before changing this.
 
 ### AC Overcool Max
 Uses the air conditioning to reduce the humidity by cooling beyond the current set point by the configured amount. Note that cooling is still determined by the set point, and the system will not resume cooling until the temperature rises above the current set point. For example, if your cooling set point is 75°F, and this value is set to 2°F, it will allow the AC to overcool to 73°F if the humidity set point has not been met.
