@@ -33,8 +33,8 @@ Here's an example of what to look for. Notice how the indoor temperature (white 
 On the other hand, for maximum comfort and cost, set this value to 70°F. This will allow the aux heat to turn on frequently to rapidly heat your home when you want a temperature increase.
 
 ### Heat Differential Temperature [(?)](Threshold-Definitions#heat-differential-temperature)
-2°F  
-_Let your home get 2°F cooler than the setpoint before enabling heat. Lower this slightly for more comfort._
+1.5°F  
+_Let your home get 1.5°F cooler than the setpoint before enabling heat. Lower this slightly for more comfort._
 
 ### Heat Dissipation Time [(?)](Threshold-Definitions#heat-dissipation-time)
 30 seconds  
@@ -45,8 +45,8 @@ _Run the fan for 30 seconds after the heat turns off to blow the remaining hot a
 _Require the aux heat to run for at least 5 minutes at a time._
 
 ### Cool Differential Temperature [(?)](Threshold-Definitions#cool-differential-temperature)
-2°F  
-_Let your home get 2°F warmer than the setpoint before enabling AC. Lower this slightly for more comfort._
+1.5°F  
+_Let your home get 1.5°F warmer than the setpoint before enabling AC. Lower this slightly for more comfort._
 
 ### Cool Dissipation Time [(?)](Threshold-Definitions#cool-dissipation-time)
 30 seconds  
