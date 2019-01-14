@@ -58,7 +58,7 @@ The minimum difference between the current temperature and the set temperature t
 The maximum amount of time this stage will run before engaging the next stage.
 
 ### Aux Reverse Staging
-When enabled, the aux heat will be disabled when the thermostat determines that it is possible for a lower stage to finish heating to the desired setpoint.
+When enabled, higher stages of aux heat will be disabled when the thermostat determines that it is possible for a lower stage to finish heating to the desired setpoint.
 
 ### Temperature Correction
 If the temperature where your thermostat is located does not represent the actual temperature, use this to compensate.
