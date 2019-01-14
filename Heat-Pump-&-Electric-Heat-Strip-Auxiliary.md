@@ -78,4 +78,4 @@ _Compressor staging is done via temperature delta, not time run._
 
 ### Aux Reverse Staging [(?)](Threshold-Definitions#aux-reverse-staging)
 On  
-_Start the compressor in stage 1, ramp up to further stages and then aux if necessary, then drop back to stage 1 to finish._
+_Start the compressor in aux stage 1, ramp up to further stages if necessary, then drop back to aux stage 1 to finish._
