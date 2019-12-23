@@ -1,1 +1,1 @@
-This information has been moved to [doc.beestat.io](https://www.notion.so/beestat/Threshold-Definitions-a48ce50525a64957ad66d19feb622db3).
+This information has been moved to [doc.beestat.io](http://doc.beestat.io).
